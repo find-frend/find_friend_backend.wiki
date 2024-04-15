@@ -8,4 +8,7 @@
 После чего картина изменится:
 ![img](https://i.imgur.com/PCWFgLY.png)
 
+Убедитесь что base ветка - это develop, а не main!
+![img](https://i.imgur.com/1L8uQLh.jpg)
+
 Теперь можно удалить весь этот текст и создать PR.
